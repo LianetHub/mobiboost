@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="es-ES">
+    @@include('html/_head.html', {})
+    <body>
+        <div class="wrapper">
+            @@include('html/_header.html', {})
+            <main class="page">
+                <section class="promo">
+                    <div class="container">
+                        <div class="promo__content">
+                            <div class="promo__cases">
+                                <div class="promo__cases-thumbs">
+                                    <div class="promo__cases-thumb">
+                                        <img src="@img/thumbs/01.jpg" class="cover-image" alt="avatar">
+                                    </div>
+                                    <div class="promo__cases-thumb">
+                                        <img src="@img/thumbs/02.jpg" class="cover-image" alt="avatar">
+                                    </div>
+                                    <div class="promo__cases-thumb">
+                                        <img src="@img/thumbs/03.jpg" class="cover-image" alt="avatar">
+                                    </div>
+                                </div>
+                                <div class="promo__cases-quantity">100+</div>
+                                <div class="promo__cases-text">Casos prácticos</div>
+                            </div>
+                            <h1 class="promo__title">Cobertura móvil estable en interiores y <span class="promo__title-underline">acceso a Internet <span class="font-secondary">de alta calidad</span></span></h1>
+                            <p class="promo__subtitle">Desde un diagnóstico preciso hasta un servicio continuo 24/7</p>
+                            <a href="#callback" data-fancybox class="promo__btn btn btn-primary btn-lg">Diagnóstico gratuito</a>
+                        </div>
+                    </div>
+                </section>
+                <section class="benefits">
+                    <div class="container">
+                        <a href="#callback" data-fancybox class="benefits__btn btn btn-primary-outline">Mobi Boost Solutions</a>
+                        <h2 class="benefits__title title">Sectores donde <span class="font-secondary color-accent">aportamos valor</span></h2>
+                        <div class="benefits__body">
+                            <div class="row">
+                                @@loop('./html/templates/_benefits-card.html', './html/json/benefits.json')
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <section id="how" class="how">
+                    <div class="container">
+                        <a href="#callback" data-fancybox class="how__btn btn btn-primary-outline">Mobi Boost Solutions</a>
+                        <h2 class="how__title title">Cómo <span class="font-secondary color-accent">lo hacemos</span></h2>
+                        <ol class="how__list">
+                            @@loop('./html/templates/_how-item.html', './html/json/how.json')
+                        </ol>
+                    </div>
+                </section>
+                <section class="order">
+                    <div class="container">
+                        <div class="order__body">
+                            <div class="row">
+                                <div class="col-xl-7 col-md-6">
+                                    <div class="order__content">
+                                        <h2 class="order__title order__title--decor title">
+                                            Solicitud de <span class="font-secondary color-accent">diagnóstico gratuito</span>
+                                        </h2>
+                                        @@include('./html/_order-form.html')
+                                    </div>
+                                </div>
+                                <div class="col-xl-5 col-md-6">
+                                    <div class="order__image order__image--decor-snowflake">
+                                        <div class="order__image-block">
+                                            <img src="@img/order-woman.png" alt="foto de una mujer">
+                                        </div>
+                                        <div class="order__image-stats">
+                                            <div class="order__image-stats-value">100+</div>
+                                            <div class="order__image-stats-text">Casos prácticos</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <section class="commands">
+                    <div class="container">
+                        <h2 class="commands__title title">Equipos</h2>
+                        <p class="commands__subtitle">Usamos equipos Stella Doradus</p>
+                        <div class="commands__body">
+                            <div class="row">
+                                <div class="col-lg-4">
+                                    <ul class="commands__list commands__list--reverse">
+                                        <li class="commands__item">100% marca europea con ingeniería y fabricación en Irlanda.</li>
+                                        <li class="commands__item">Todos los repetidores son completamente legales y cuentan con certificación oficial.</li>
+                                        <li class="commands__item">Los dispositivos pasan estrictas pruebas antes de su lanzamiento y cumplen con las normas europeas de seguridad y sanidad.</li>
+                                    </ul>
+                                </div>
+                                <div class="col-lg-4 order-first-mobile">
+                                    <div class="commands__image">
+                                        <img src="@img/commands.png" alt="equipos">
+                                    </div>
+                                </div>
+                                <div class="col-lg-4">
+                                    <ul class="commands__list">
+                                        <li class="commands__item">La cobertura en interiores y la protección de la red de los operadores está <br> garantizada gracias a la incorporación del (AGC) control automático de ganancia.</li>
+                                        <li class="commands__item">Fácil acceso en remoto gracias a la eSIM integrada, lo cual simplifica la monitorización externa y garantiza que todos los equipos estén online y sin sobrecargas.</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="commands__warning">
+                                <div class="commands__warning-icon">
+                                    <img src="@img/icons/info-circle.svg" alt="icon">
+                                </div>
+                                <div class="commands__warning-text">Somos agentes certificados de Stella Doradus en España. Nuestros instaladores están altamente cualificados y acreditados para la instalación de sus equipos.</div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <section id="about" class="about">
+                    <div class="container">
+                        <a href="#callback" data-fancybox class="about__btn btn btn-primary-outline">Mobi Boost Solutions</a>
+                        <h2 class="about__title title">Quiénes <span class="font-secondary color-accent">somos</span></h2>
+                        <picture class="about__image">
+                            <source media="(min-width: 767.98px)" srcset="@img/about.jpg">
+                            <img src="@img/about-mobile.jpg" class="cover-image" alt="nuestro equipo">
+                        </picture>
+                        <div class="about__description">
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <h3>Historia y equipo</h3>
+                                    <p>La empresa Mobi Boost Solutions fue fundada en Valencia con el objetivo de resolver un problema cada vez más común en zonas urbanas y rurales: la falta de&nbsp;cobertura móvil en interiores. Desde su inicio, nos hemos basado en tecnologías comprobadas y eficaces, sin cuotas mensuales, con el compromiso de ofrecer servicios éticos y profesionales que respondan a las necesidades de nuestros clientes.</p>
+                                    <p>Somos un equipo de especialistas técnicos e ingenieros en telecomunicaciones, formados directamente por fabricantes como Stella Doradus. Abordamos cada proyecto de manera integral: realizamos estudios de cobertura, diseñamos soluciones adaptadas a las condiciones de cada instalación, y nos encargamos de la implementación, configuración y mantenimiento del sistema.</p>
+                                </div>
+                                <div class="col-md-6">
+                                    <h3>Historia y equipo</h3>
+                                    <ul>
+                                        <li>Siempre desarrollamos la documentación técnica, no trabajamos “a ojo de buen cubero”.</li>
+                                        <li>Digitalizamos los resultados: medimos la señal antes y después de la instalación.</li>
+                                        <li>Economizamos y agilizamos el proceso: utilizamos equipos 100% europeos.</li>
+                                        <li>Valoramos su tranquilidad: tras la instalación monitorizamos el sistema de forma remota y ofrecemos mantenimiento.</li>
+                                        <li>Trabajamos en toda España, desplazándonos a cualquier región del país.</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <section id="cases" class="cases">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-lg-6">
+                                <a href="#callback" data-fancybox class="cases__btn btn btn-primary-outline">Mobi Boost Solutions</a>
+                                <h2 class="cases__title title">Casos <span class="font-secondary color-accent">prácticos</span></h2>
+                                <p class="cases__subtitle">Somos agentes certificados de Stella Doradus en España. Nuestros instaladores están altamente cualificados y acreditados para la instalación de sus equipos.</p>
+                                <ul class="cases__list">
+                                    @@loop('./html/templates/_case.html', './html/json/_cases.json')
+                                </ul>
+                            </div>
+                            <div class="col-lg-6">
+                                <ul class="cases__list">
+                                    @@loop('./html/templates/_case.html', './html/json/_cases-2.json')
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <section class="reviews">
+                    <div class="container">
+                        <a href="#callback" data-fancybox class="reviews__btn btn btn-primary-outline">Mobi Boost Solutions</a>
+                        <h2 class="reviews__title title">Certificados, <span class="font-secondary color-accent">reseñas</span></h2>
+                        <div class="reviews__slider swiper">
+                            <div class="swiper-wrapper">
+                                <div class="reviews__slide swiper-slide">
+                                    <div class="reviews__slide-image">
+                                        <img src="@img/review.jpg" class="cover-image" alt="photo">
+                                    </div>
+                                    <div class="reviews__slide-desc">Desde un diagnóstico preciso hasta un servicio continuo 24/7</div>
+                                </div>
+                                <div class="reviews__slide swiper-slide">
+                                    <div class="reviews__slide-image">
+                                        <img src="@img/review.jpg" class="cover-image" alt="photo">
+                                    </div>
+                                    <div class="reviews__slide-desc">Desde un diagnóstico preciso hasta un servicio continuo 24/7</div>
+                                </div>
+                                <div class="reviews__slide swiper-slide">
+                                    <div class="reviews__slide-image">
+                                        <img src="@img/review.jpg" class="cover-image" alt="photo">
+                                    </div>
+                                    <div class="reviews__slide-desc">Desde un diagnóstico preciso hasta un servicio continuo 24/7</div>
+                                </div>
+                                <div class="reviews__slide swiper-slide">
+                                    <div class="reviews__slide-image">
+                                        <img src="@img/review.jpg" class="cover-image" alt="photo">
+                                    </div>
+                                    <div class="reviews__slide-desc">Desde un diagnóstico preciso hasta un servicio continuo 24/7</div>
+                                </div>
+                                <div class="reviews__slide swiper-slide">
+                                    <div class="reviews__slide-image">
+                                        <img src="@img/review.jpg" class="cover-image" alt="photo">
+                                    </div>
+                                    <div class="reviews__slide-desc">Desde un diagnóstico preciso hasta un servicio continuo 24/7</div>
+                                </div>
+                            </div>
+                            <div class="reviews__controls">
+                                <button type="button" class="reviews__prev swiper-button-prev"></button>
+                                <div class="reviews__pagination swiper-pagination"></div>
+                                <button type="button" class="reviews__next swiper-button-next"></button>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <section id="faq" class="faq">
+                    <div class="container">
+                        <a href="#callback" data-fancybox class="faq__btn btn btn-primary-outline">Mobi Boost Solutions</a>
+                        <h2 class="faq__title title">Sus <span class="font-secondary color-accent">preguntas</span></h2>
+                        <ul class="faq__list">
+                            @@loop('./html/templates/_faq-item.html', './html/json/_faq.json')
+                        </ul>
+                    </div>
+                </section>
+                <section class="order">
+                    <div class="container">
+                        <div class="order__body">
+                            <div class="row">
+                                <div class="col-xl-7 col-lg-6">
+                                    <div class="order__content">
+                                        <h2 class="order__title order__title--small title">
+                                            ¿No encontró respuesta a su pregunta? <span class="font-secondary color-accent">¡Consúltenos!</span>
+                                        </h2>
+                                        @@include('./html/_order-form.html')
+                                        <div class="order__contacts">
+                                            <a href="tel:+34963811782" class="order__contact contact-block icon-phone">
+                                                <span class="contact-block__content">
+                                                    <span class="contact-block__title">Teléfono:</span>
+                                                    <span class="contact-block__value">+34 963 81 17 82</span>
+                                                </span>
+                                            </a>
+                                            <a href="tel:+34236272722" class="order__contact contact-block icon-whatsapp">
+                                                <span class="contact-block__content">
+                                                    <span class="contact-block__title">Teléfono:</span>
+                                                    <span class="contact-block__value">236-272-722</span>
+                                                </span>
+                                            </a>
+                                            <a href="mailto:XXXXX@damal.mobi" class="order__contact contact-block icon-envelope">
+                                                <span class="contact-block__content">
+                                                    <span class="contact-block__title">Email:</span>
+                                                    <span class="contact-block__value">XXXXX@damal.mobi</span>
+                                                </span>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-xl-5 col-lg-6">
+                                    <div class="order__image">
+                                        <div class="order__image-block">
+                                            <img src="@img/order-man.png" alt="foto de una mujer">
+                                        </div>
+                                        <div class="order__image-stats">
+                                            <div class="order__image-stats-value">100+</div>
+                                            <div class="order__image-stats-text">Casos prácticos</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <section id="contacts" class="contacts">
+
+                    <div class="container">
+                        <div class="contacts__content">
+                            <h2 class="contacts__title title">
+                                Sus <span class="font-secondary color-accent">preguntas</span>
+                            </h2>
+                            <ul class="contacts__list">
+                                <li class="contacts__item">
+                                    <div class="contacts__item-icon icon-block">
+                                        <img src="@img/icons/map-marker.svg" alt="icon">
+                                    </div>
+                                    <div class="contacts__item-content">
+                                        <div class="contacts__item-caption">Dirección:</div>
+                                        <div class="contacts__item-value">Guillem d’Anglesola 27, 46022, Valencia</div>
+                                    </div>
+                                </li>
+                                <li class="contacts__item">
+                                    <div class="contacts__item-icon icon-block">
+                                        <img src="@img/icons/clock.svg" alt="icon">
+                                    </div>
+                                    <div class="contacts__item-content">
+                                        <div class="contacts__item-caption">Horario de atención:</div>
+                                        <div class="contacts__item-value">Lunes – Viernes: 9.00-17.00</div>
+                                    </div>
+                                </li>
+                                <li class="contacts__item">
+                                    <div class="contacts__item-icon icon-block">
+                                        <img src="@img/icons//exclamation-circle.svg" alt="icon">
+                                    </div>
+                                    <div class="contacts__item-content">
+                                        <div class="contacts__item-value">Reuniones solo con cita previa</div>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="contacts__map">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d1520.4202699680254!2d-0.34618633283483957!3d39.46651432161964!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sru!2sro!4v1759670623467!5m2!1sru!2sro" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </section>
+            </main>
+            @@include('html/_footer.html', {})
+            @@include('html/_modal.html', {})
+            @@include('html/_js.html', {})
+        </div>
+    </body>
+</html>

@@ -1,0 +1,42 @@
+[
+    {
+        "image": "@img/icons/car-sideview.svg",
+        "title": "Aparcamientos",
+        "description": "Mejoramos la señal de cobertura para que pueda aprovechar al máximo todos los niveles interiores de su parking."
+    },
+    {
+        "image": "@img/icons/bed-double.svg",
+        "title": "Hoteles",
+        "description": "La cobertura móvil es clave para la comodidad de los huéspedes. Aseguramos señal estable en interiores: habitaciones, pasillos y zonas comunes."
+    },
+    {
+        "image": "@img/icons/shopping-bag.svg",
+        "title": "Cadenas de tiendas",
+        "description": "Garantizamos una señal estable. Como parte del mantenimiento, monitorizamos el sistema y resolvemos rápidamente cualquier incidencia."
+    },
+    {
+        "image": "@img/icons/hospital.svg",
+        "title": "Hospitales y clínicas",
+        "description": "Implementamos sistemas seguros que cumplen con los estándares médicos. La infraestructura crítica funciona de manera estable."
+    },
+    {
+        "image": "@img/icons/flower.svg",
+        "title": "Fabricas y explotaciones agrícolas",
+        "description": "En zonas remotas la señal exterior se pierde en interiores. Aseguramos cobertura estable en naves y espacios productivos."
+    },
+    {
+        "image": "@img/icons/bag.svg",
+        "title": "Centros comerciales y&nbsp;oficinas",
+        "description": "Eliminamos las zonas muertas de cobertura en interiores, mejorando la experiencia de inquilinos y visitantes."
+    },
+    {
+        "image": "@img/icons/store.svg",
+        "title": "Almacenes e instalaciones industriales",
+        "description": "Mejoramos la calidad de la señal, optimizando la logística, la coordinación y la seguridad en el lugar de trabajo."
+    },
+    {
+        "image": "@img/icons/document-layout-left.svg",
+        "title": "Otros sectores",
+        "description": "Desarrollamos e implantamos soluciones modernas para garantizar la cobertura móvil en cualquier tipo de instalación."
+    }
+]

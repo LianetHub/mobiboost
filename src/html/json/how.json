@@ -1,0 +1,32 @@
+[
+    {
+        "image": "@img/how/01.jpg",
+        "icon": "@img/icons/comment-alt-lines.svg",
+        "text": "Envíenos una solicitud o llámenos. Aclararemos <br> todos los detalles del proyecto"
+    },
+    {
+        "image": "@img/how/02.jpg",
+        "icon": "@img/icons/constructor.svg",
+        "text": "Nos desplazamos gratuitamente a su instalación para realizar un diagnóstico de la señal"
+    },
+    {
+        "image": "@img/how/03.jpg",
+        "icon": "@img/icons/image-edit.svg",
+        "text": "Desarrollamos un proyecto considerando interferencias y pérdida de señal en interiores."
+    },
+    {
+        "image": "@img/how/04.jpg",
+        "icon": "@img/icons/wrench.svg",
+        "text": "Entregamos e instalamos el equipo garantizando señal en interiores"
+    },
+    {
+        "image": "@img/how/05.jpg",
+        "icon": "@img/icons/rss.svg",
+        "text": "Medimos la señal y la comparamos con los datos del diagnóstico inicial: podrá ver la diferencia"
+    },
+    {
+        "image": "@img/how/06.jpg",
+        "icon": "@img/icons/chat-bubble-user.svg",
+        "text": "Usted obtiene una cobertura estable en interiores + servicio profesional 24/7"
+    }
+]

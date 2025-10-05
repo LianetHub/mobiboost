@@ -1,0 +1,62 @@
+.footer {
+	padding: 2.13rem 0 rem(30);
+	// .footer__body
+	&__body {
+		display: flex;
+		align-items: center;
+		flex-wrap: wrap;
+		gap: 1rem;
+		@media (min-width: $md2) {
+			gap: 1.5rem;
+			flex-wrap: nowrap;
+		}
+		@media (min-width: $md1) {
+			gap: 2.5rem;
+		}
+	}
+	// .footer__logo
+	&__logo {
+		max-width: 9.375rem;
+	}
+	// .footer__menu
+	&__menu {
+		flex: 1 1 auto;
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		flex-wrap: wrap;
+		row-gap: 1rem;
+		@media (min-width: $md3) {
+			flex-wrap: nowrap;
+		}
+	}
+	// .footer__bottom
+	&__bottom {
+		margin-top: 1.5rem;
+		border-top: rem(1) solid #a6a6a6;
+		padding-top: 1.25rem;
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		color: #a6a6a6;
+		font-size: 0.75rem;
+		line-height: 120%;
+		flex-direction: column;
+
+		@media (min-width: $md4) {
+			flex-direction: row;
+		}
+	}
+	// .footer__copyright
+	&__copyright {
+	}
+	// .footer__privacy
+	&__privacy {
+		text-decoration: underline;
+		@media (any-hover: hover) {
+			&:hover {
+				text-decoration: none;
+			}
+		}
+	}
+}

@@ -1,0 +1,49 @@
+.fancybox__container {
+	max-width: 100% !important;
+	padding: 0 !important;
+}
+
+.fancybox__slide {
+	padding: 1rem;
+}
+
+.fancybox__backdrop {
+	background: rgba($color: #2b2a29, $alpha: 0.6);
+}
+
+.fancybox__content {
+	color: inherit;
+	background: none;
+	padding: 0;
+}
+
+.fancybox__content :focus:not(.carousel__button.is-close) {
+	outline: none;
+}
+
+.popup {
+	display: none;
+	background: #fafafa;
+	color: #2b2a29;
+	position: relative;
+	border-radius: 1.875rem;
+	max-width: 44.375rem;
+	width: 100%;
+	padding: 1.25rem;
+	@media (min-width: $md4) {
+		padding: 2.5rem 3.75rem;
+		.form__btn,
+		.form__checkbox {
+			width: fit-content;
+			display: flex;
+			margin-inline: auto;
+		}
+	}
+	// .popup__title
+	&__title {
+		text-align: center;
+		@media (max-width: $md4) {
+			font-size: 1.625rem;
+		}
+	}
+}

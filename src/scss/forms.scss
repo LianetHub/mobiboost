@@ -1,0 +1,260 @@
+.form {
+	// .form__field
+	&__field {
+	}
+
+	// .form__field
+	&__field {
+		position: relative;
+		display: block;
+		&::before {
+			position: absolute;
+			left: rem(24);
+			top: rem(20);
+			width: 1.25rem;
+			height: 1.25rem;
+			font-size: 1.25rem;
+			display: flex;
+			justify-content: center;
+			align-items: center;
+			color: $accent;
+		}
+	}
+
+	// .form__control
+	&__control {
+		text-overflow: ellipsis;
+		transition: border-color 0.3s ease, color 0.3s ease;
+		width: 100%;
+		border-radius: 2.6875rem;
+		background: #fff;
+		color: $text;
+		border: rem(1) solid #fff;
+		color: #2b2a29;
+		font-weight: 500;
+		line-height: 140%;
+		line-height: 122.222%;
+		min-height: rem(50);
+		padding: rem(13) 3.38rem;
+		font-size: 0.875rem;
+		@media (min-width: $md4) {
+			font-size: 1rem;
+			padding: rem(17) 3.38rem;
+			min-height: rem(58);
+		}
+		&:-webkit-autofill,
+		&:not(:placeholder-shown),
+		&._input {
+			padding: rem(20) 3.38rem rem(6);
+			@media (min-width: $md4) {
+				padding: rem(28) 3.38rem rem(6);
+			}
+			& + .form__field-placeholder {
+				top: 0.65rem;
+				font-weight: 300;
+				line-height: 140%;
+				left: 3.38rem;
+				font-size: 0.75rem;
+				@media (min-width: $md4) {
+					font-size: 0.875rem;
+				}
+			}
+		}
+
+		&:hover,
+		&:focus {
+			border-color: $accent;
+		}
+		&:disabled {
+			background: #ddd;
+			border-color: #ddd;
+		}
+		&._error {
+			border-bottom: rem(1) solid #f04438;
+			& + .form__field-placeholder {
+				color: #f04438;
+			}
+		}
+		&:is(textarea) {
+			border-radius: 1.875rem;
+			resize: none;
+			height: 9rem;
+			@media (min-width: $md4) {
+				height: 7.5rem;
+			}
+		}
+	}
+	// .form__field-placeholder
+	&__field-placeholder {
+		position: absolute;
+		top: 1.25rem;
+		left: 3.45rem;
+		color: #a6a6a6;
+		font-weight: 500;
+		line-height: 140%;
+		display: block;
+		transition: all 0.3s ease;
+		font-size: 0.875rem;
+		@media (min-width: $md4) {
+			font-size: 1rem;
+		}
+	}
+	// .form__checkbox
+	&__checkbox {
+		display: block;
+		margin-top: 0.875rem;
+		@media (min-width: $md4) {
+			margin-top: rem(8);
+		}
+	}
+	// .form__checkbox-input
+	&__checkbox-input {
+		&:checked {
+			& + .form__checkbox-text {
+				&::before {
+					background: $accent;
+					@extend %ic, .icon-check;
+				}
+			}
+		}
+	}
+
+	// .form__checkbox-text
+	&__checkbox-text {
+		position: relative;
+		align-content: center;
+		width: fit-content;
+		font-size: 0.75rem;
+		font-weight: 400;
+		line-height: 120%;
+		min-height: 1rem;
+		padding-left: 1.5rem;
+		cursor: pointer;
+		user-select: none;
+		color: #a6a6a6;
+		display: block;
+		&::before {
+			content: "";
+			position: absolute;
+			top: 50%;
+			transform: translateY(-50%);
+			left: 0;
+			display: flex;
+			justify-content: center;
+			align-items: center;
+			border: rem(1) solid $accent;
+			color: #fff;
+			width: rem(16);
+			height: rem(16);
+			border-radius: rem(4);
+			display: flex;
+			justify-content: center;
+			align-items: center;
+		}
+		& a {
+			text-decoration-line: underline;
+			text-decoration-style: solid;
+			text-decoration-skip-ink: auto;
+			text-decoration-thickness: auto;
+			text-underline-offset: auto;
+			text-underline-position: from-font;
+			color: $accent;
+			@media (any-hover: hover) {
+				&:hover {
+					text-decoration: none;
+				}
+			}
+		}
+	}
+	// .form__btn
+	&__btn {
+		width: 100%;
+		@media (min-width: $md2) {
+			width: fit-content;
+			position: relative;
+			&::before {
+				content: "";
+				position: absolute;
+				top: 0;
+				left: calc(100% + 1rem);
+				width: rem(63);
+				height: rem(50);
+				background: url("@img/decor/arrow-order.svg") center / contain no-repeat;
+			}
+		}
+	}
+}
+
+.btn {
+	cursor: pointer;
+	position: relative;
+	z-index: 1;
+	display: inline-flex;
+	justify-content: center;
+	align-items: center;
+	text-align: center;
+	user-select: none;
+	transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+
+	border-radius: 3.125rem;
+	font-weight: 500;
+	line-height: 140%;
+	font-size: 0.75rem;
+	min-height: rem(33);
+	padding: rem(8) rem(21);
+	@media (min-width: $md2) {
+		padding: rem(9) rem(23.5);
+		min-height: rem(40);
+		font-size: 0.875rem;
+	}
+
+	&:focus-visible {
+		box-shadow: 0 0 rem(1) rem(1) $accent;
+	}
+
+	&.btn-primary {
+		border: rem(1) solid $accent;
+		background: $accent;
+		color: #fff;
+
+		&:hover {
+			border: rem(1) solid darken($color: $accent, $amount: 10);
+			background: darken($color: $accent, $amount: 10);
+		}
+		&:active {
+			border: rem(1) solid darken($color: $accent, $amount: 15);
+			background: darken($color: $accent, $amount: 15);
+		}
+	}
+
+	&.btn-primary-outline {
+		border: rem(1) solid $accent;
+		color: $accent;
+
+		&:hover {
+			background: $accent;
+			color: #fff;
+		}
+		&:active {
+			border: rem(1) solid darken($color: $accent, $amount: 10);
+			background: darken($color: $accent, $amount: 10);
+			color: #fff;
+		}
+	}
+
+	&.btn-lg {
+		font-size: 0.875rem;
+		padding: rem(14) rem(64.5);
+		@media (min-width: $md2) {
+			padding: rem(17) rem(64.5);
+			font-size: 1rem;
+		}
+	}
+
+	&:disabled,
+	&[aria-disabled="true"] {
+		pointer-events: none;
+		&::before {
+		}
+	}
+}

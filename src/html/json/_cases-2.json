@@ -1,0 +1,30 @@
+[
+    {
+        "icon": "@img/icons/shovel.svg",
+        "name": "Agricultura",
+        "case": "Comunicación fluida en fábricas remotas <br> y campos alejados.",
+        "text": [
+            "Una empresa europea agrupa cooperativas agrícolas en una región de España y construye fábricas de conservación de productos frescos directamente en los campos, lejos de zonas habitadas.",
+            "La cobertura móvil en espacios abiertos era débil y, dentro de los edificios, en el momento de la inspección el servicio prácticamente no existía. La comunicación entre empleados y departamentos se veía muy limitada, ralentizando y afectando los procesos de trabajo.",
+            "Diseñamos un proyecto, instalamos el equipo y proporcionamos señal estable y de calidad en todas las instalaciones. El cliente mejoró notablemente la comunicación interna y aumentó la eficiencia de la producción."
+        ]
+    },
+    {
+        "icon": "@img/icons/adjust-circle.svg",
+        "name": "Ganadería",
+        "case": "Granjas aisladas ahora con cobertura <br> móvil estable en todo momento.",
+        "text": [
+            "Un importante productor de carne de ave ecológica (sin uso de antibióticos) abre granjas en valles remotos para minimizar riesgos de propagación de infecciones. Sin embargo, en dichas instalaciones no había cobertura móvil estable, lo que dificultaba la comunicación con el personal.",
+            "Nuestro equipo desarrolló un proyecto, instaló el equipo y garantizó señal estable y de calidad en interiores. El cliente resolvió su problema de comunicación con el personal y optimizó sus procesos de trabajo."
+        ]
+    },
+    {
+        "icon": "@img/icons/shop.svg",
+        "name": "Retail",
+        "case": "Gran minorista español requería apoyo <br> para mejorar su cobertura móvil.",
+        "text": [
+            "Un gran minorista español buscaba un socio capaz de resolver de forma integral los problemas de cobertura móvil. La tarea del cliente consistía únicamente en indicar qué tienda tenía incidencias de señal.",
+            "Por nuestra parte, realizamos la instalación del equipo según los estándares corporativos, entregamos la documentación técnica necesaria y ofrecimos un contrato anual de mantenimiento y monitoreo del sistema."
+        ]
+    }
+]
